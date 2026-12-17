@@ -34,7 +34,7 @@ Child rectangles are derived from the parent's size, so coordinates are never st
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/quadtree-image-compressor.git
+git clone https://github.com/shyamss8240-boop/quadtree-image-compressor.git
 cd quadtree-image-compressor
 pip install -r requirements.txt
 ```
